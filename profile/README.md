@@ -2,6 +2,8 @@
 
 **Secure Post-Quantum-Safe Billing & Payment Platform That Heals and Scales Itself.**
 
+**Built on [Sentin8](https://sentin8.dev), which is [OpenID Certified](https://sentin8.dev/certification)** - the platform underneath this vertical is certified by the OpenID Foundation.
+
 Bill8 is the billing layer of the Sentin8 platform - a complete payments and billing product that lets any merchant accept money, manage recurring revenue, onboard sellers, and pay out funds, all with a provable, replayable audit trail.
 
 ## Infrastructure independence
