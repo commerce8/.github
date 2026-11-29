@@ -57,7 +57,7 @@ match your operational needs.
 | Repository | Description |
 |---|---|
 | `bill8-portal` | Merchant portal for managing accounts, billing, and payouts |
-| `bill8-admin` | Vertical admin console (RFW) |
+| `bill8-admin` | Vertical admin console (SDUI) |
 
 ## Platform Dependencies
 
