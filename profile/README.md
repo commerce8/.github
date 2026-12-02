@@ -43,9 +43,8 @@ match your operational needs.
 
 | Service | Domain | What it does |
 |---|---|---|
-| **Bill8:Merchants** | Connected Accounts | Onboarding, persons, identity verification, external accounts, login links, account links |
+
 | **Bill8:Payments** | Payment Processing | Customers, payment methods, intents, charges, refunds, disputes, setup intents, tokens |
-| **Bill8:Checkout** | Hosted Checkout | Sessions, payment links, hosted payment pages |
 | **Bill8:Billing** | Recurring Billing | Products, prices, subscriptions, invoices, usage records, coupons, credits, proration |
 | **Bill8:Ledger** | Money Engine | Balances, balance transactions, payouts, transfers, fee models |
 | **Bill8:Webhooks** | Event Delivery | Event materialization, endpoint management, signed delivery with retry |
@@ -56,6 +55,8 @@ match your operational needs.
 
 | Repository | Description |
 |---|---|
+| `bill8-merchant` | Merchant onboarding and connected-accounts console: persons, identity verification, external accounts, login and account links |
+| `bill8-checkout` | Hosted checkout pages: sessions, payment links, the customer-facing payment flow |
 | `bill8-portal` | Merchant portal for managing accounts, billing, and payouts |
 | `bill8-admin` | Vertical admin console (SDUI) |
 
