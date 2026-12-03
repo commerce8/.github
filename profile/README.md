@@ -1,6 +1,6 @@
 # Bill8 - Billing & Payment Platform
 
-**Secure Post-Quantum-Safe Billing & Payment Platform That Heals and Scales Itself.**
+**Autonomous, Quantum-Safe, Ultra-Low-Latency Billing & Payments.**
 
 **Built on [Sentin8](https://sentin8.dev), which is [OpenID Certified](https://sentin8.dev/certification)** - the platform underneath this vertical is certified by the OpenID Foundation.
 
