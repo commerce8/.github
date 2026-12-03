@@ -44,21 +44,28 @@ match your operational needs.
 | Service | Domain | What it does |
 |---|---|---|
 
-| **Bill8:Payments** | Payment Processing | Customers, payment methods, intents, charges, refunds, disputes, setup intents, tokens |
-| **Bill8:Billing** | Recurring Billing | Products, prices, subscriptions, invoices, usage records, coupons, credits, proration |
-| **Bill8:Ledger** | Money Engine | Balances, balance transactions, payouts, transfers, fee models |
-| **Bill8:Webhooks** | Event Delivery | Event materialization, endpoint management, signed delivery with retry |
-| **Bill8:Risk** | Fraud Prevention | Rules, velocity checks, sanctions screening, review queue |
-| **Bill8:Reporting** | Reports | Report runs, report types, scheduled reports |
+| **[Bill8:Payments](https://github.com/commerce8/bill8-payments)** | Payment Processing | Customers, payment methods, intents, charges, refunds, disputes, setup intents, tokens |
+| **[Bill8:Billing](https://github.com/commerce8/bill8-billing)** | Recurring Billing | Products, prices, subscriptions, invoices, usage records, coupons, credits, proration |
+| **[Bill8:Ledger](https://github.com/commerce8/bill8-ledger)** | Money Engine | Balances, balance transactions, payouts, transfers, fee models |
+| **[Bill8:Webhooks](https://github.com/commerce8/bill8-webhooks)** | Event Delivery | Event materialization, endpoint management, signed delivery with retry |
+| **[Bill8:Risk](https://github.com/commerce8/bill8-risk)** | Fraud Prevention | Rules, velocity checks, sanctions screening, review queue |
+| **[Bill8:Reporting](https://github.com/commerce8/bill8-reporting)** | Reports | Report runs, report types, scheduled reports |
 
 ## Flutter Apps
 
 | Repository | Description |
 |---|---|
-| `bill8-merchant` | Merchant onboarding and connected-accounts console: persons, identity verification, external accounts, login and account links |
-| `bill8-checkout` | Hosted checkout pages: sessions, payment links, the customer-facing payment flow |
-| `bill8-portal` | Merchant portal for managing accounts, billing, and payouts |
-| `bill8-admin` | Vertical admin console (SDUI) |
+| [`bill8-merchant`](https://github.com/commerce8/bill8-merchant) | Merchant onboarding and connected-accounts console: persons, identity verification, external accounts, login and account links |
+| [`bill8-checkout`](https://github.com/commerce8/bill8-checkout) | Hosted checkout pages: sessions, payment links, the customer-facing payment flow |
+| [`bill8-portal`](https://github.com/commerce8/bill8-portal) | Merchant portal for managing accounts, billing, and payouts |
+| [`bill8-admin`](https://github.com/commerce8/bill8-admin) | Vertical admin console (SDUI) |
+
+## SDK & Tooling
+
+| Repository | Contents |
+|---|---|
+| [`bill8-sdk`](https://github.com/commerce8/bill8-sdk) | The `bill8` facade crate: typed clients and wire contracts for every bill8 service |
+| [`bill8-site`](https://github.com/commerce8/bill8-site) | The public website at [bill8.dev](https://bill8.dev) |
 
 ## Platform Dependencies
 
@@ -66,14 +73,14 @@ Bill8 depends on these Sentin8 platform services for cross-cutting concerns:
 
 | Platform Service | What Bill8 gets from it | Dependency direction |
 |---|---|---|
-| **Sentin8:Auth** | Customer identity, sign-in, credentials, tokens to clients | bill8 → Auth (verification + M2M identity) |
-| **Sentin8:BFF** | Client session custody, proxying, delegation gateway | bill8 ← BFF (user tokens proxied to services) |
-| **Sentin8:Bus** | Event transport, durability, delivery (Bus-side) | bill8 → Bus (produce + consume domain events) |
-| **Sentin8:Flow** | Workflow orchestration (subscription retries, invoice runs) | bill8 → Flow (workflow execution) |
-| **Sentin8:Cron** | Scheduling / timing of scheduled work (invoice runs, reports) | bill8 → Cron (schedule registration) |
-| **Sentin8:Func** | Tenant-authored executable hooks | bill8 ← Func (proxy-back handlers for hooks) |
-| **Sentin8:Storage** | Object storage (report files, invoice PDFs) | bill8 → Storage (document PUT/GET) |
-| **Sentin8:Stat** | Analytics dashboards / KPI computation | bill8 → Stat (event ingestion) |
+| **[Sentin8:Auth](https://github.com/Sentin8/sentin8-auth)** | Customer identity, sign-in, credentials, tokens to clients | bill8 → Auth (verification + M2M identity) |
+| **[Sentin8:BFF](https://github.com/Sentin8/sentin8-bff)** | Client session custody, proxying, delegation gateway | bill8 ← BFF (user tokens proxied to services) |
+| **[Sentin8:Bus](https://github.com/Sentin8/sentin8-bus)** | Event transport, durability, delivery (Bus-side) | bill8 → Bus (produce + consume domain events) |
+| **[Sentin8:Flow](https://github.com/Sentin8/sentin8-flow)** | Workflow orchestration (subscription retries, invoice runs) | bill8 → Flow (workflow execution) |
+| **[Sentin8:Cron](https://github.com/Sentin8/sentin8-cron)** | Scheduling / timing of scheduled work (invoice runs, reports) | bill8 → Cron (schedule registration) |
+| **[Sentin8:Func](https://github.com/Sentin8/sentin8-func)** | Tenant-authored executable hooks | bill8 ← Func (proxy-back handlers for hooks) |
+| **[Sentin8:Storage](https://github.com/Sentin8/sentin8-storage)** | Object storage (report files, invoice PDFs) | bill8 → Storage (document PUT/GET) |
+| **[Sentin8:Stat](https://github.com/Sentin8/sentin8-stat)** | Analytics dashboards / KPI computation | bill8 → Stat (event ingestion) |
 
 ## Key Invariants
 
